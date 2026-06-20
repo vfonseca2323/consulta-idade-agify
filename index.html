@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta de Idade | API Agify</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <main class="card">
+    <header class="card__header">
+      <span class="card__eyebrow">API Agify · Estimativa por nome</span>
+      <h1 class="card__title">Quantos anos tem esse nome?</h1>
+      <p class="card__subtitle">
+        Digite um nome e descubra a idade média estimada com base em
+        dados estatísticos públicos.
+      </p>
+    </header>
+
+    <form id="form-consulta" class="form" autocomplete="off">
+      <label for="input-nome" class="form__label">Nome</label>
+      <div class="form__row">
+        <input
+          type="text"
+          id="input-nome"
+          name="nome"
+          class="form__input"
+          placeholder="Ex: Maria"
+          required
+        >
+        <button type="submit" id="btn-consultar" class="form__button">
+          Consultar
+        </button>
+      </div>
+    </form>
+
+    <section id="area-resultado" class="resultado" aria-live="polite">
+      <p class="resultado__vazio">
+        Nenhuma consulta feita ainda. Digite um nome acima para começar.
+      </p>
+    </section>
+
+    <p id="area-erro" class="erro" role="alert" hidden></p>
+  </main>
+ 
+  <script src="typescript.js"></script>
+</body>
+</html>
+ 
